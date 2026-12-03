@@ -72,15 +72,6 @@
   "cover": "https://assets.tcgdex.net/fr/me/me01/136"
  },
  {
-  "id": "sv10.5b",
-  "name": "Foudre Noire",
-  "serie": "Écarlate et Violet",
-  "logo": "https://assets.tcgdex.net/fr/sv/sv10.5b/logo",
-  "total": 172,
-  "releaseDate": "2025-07-17",
-  "cover": "https://assets.tcgdex.net/fr/sv/sv10.5b/124"
- },
- {
   "id": "sv10.5w",
   "name": "Flamme Blanche",
   "serie": "Écarlate et Violet",
@@ -88,6 +79,15 @@
   "total": 173,
   "releaseDate": "2025-07-17",
   "cover": "https://assets.tcgdex.net/fr/sv/sv10.5w/125"
+ },
+ {
+  "id": "sv10.5b",
+  "name": "Foudre Noire",
+  "serie": "Écarlate et Violet",
+  "logo": "https://assets.tcgdex.net/fr/sv/sv10.5b/logo",
+  "total": 172,
+  "releaseDate": "2025-07-17",
+  "cover": "https://assets.tcgdex.net/fr/sv/sv10.5b/124"
  },
  {
   "id": "sv10",
